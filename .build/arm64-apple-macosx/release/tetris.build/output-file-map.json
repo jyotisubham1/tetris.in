@@ -1,0 +1,49 @@
+{
+  "": {
+    "dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/tetris.d",
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/tetris.o",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/master.swiftdeps"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/ANSI.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI.dia"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Board.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board.dia"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/GameState.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState.dia"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Renderer.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer.dia"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/TerminalController.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController.dia"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Tetromino.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino.dia"
+  },
+  "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/main.swift": {
+    "object": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main.swift.o",
+    "swiftmodule": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main.swiftdeps",
+    "diagnostics": "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main.dia"
+  }
+}

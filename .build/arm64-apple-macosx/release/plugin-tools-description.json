@@ -1,0 +1,335 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.tetris-arm64-apple-macosx26.0-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/sources",
+      "importPath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/ANSI.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Board.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/GameState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Renderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/TerminalController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Tetromino.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "tetris",
+      "moduleOutputPath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/Modules/tetris.swiftmodule",
+      "objects" : [
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI.swift.o",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board.swift.o",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState.swift.o",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer.swift.o",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController.swift.o",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino.swift.o",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "11",
+        "-serialize-diagnostics",
+        "-O",
+        "-j11",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "tetris_main",
+        "-color-diagnostics",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "tetris_in"
+      ],
+      "outputFileMapPath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/Modules/tetris.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/ANSI.swift",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Board.swift",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/GameState.swift",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Renderer.swift",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/TerminalController.swift",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Tetromino.swift",
+        "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/main.swift"
+      ],
+      "tempsPath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "tetris" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "tetris",
+      "-package-name",
+      "tetris_in",
+      "-c",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/ANSI.swift",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Board.swift",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/GameState.swift",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Renderer.swift",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/TerminalController.swift",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Tetromino.swift",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/main.swift",
+      "-I",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "11",
+      "-serialize-diagnostics",
+      "-O",
+      "-j11",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "tetris_main",
+      "-color-diagnostics",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "tetris_in",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "tetris" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    },
+    "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/ANSI.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Board.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/GameState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Renderer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/TerminalController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/Tetromino.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/sources"
+    },
+    "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/ANSI.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Board.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/GameState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Renderer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/TerminalController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/Tetromino.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.build/main.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/jyotisubham/Documents/Projects/repo/tetris.in/tetris.in/.build/arm64-apple-macosx/release/tetris.product/Objects.LinkFileList"
+    }
+  }
+}
